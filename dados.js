@@ -278,6 +278,9 @@ const compras6Set = [
 
 // --- TREINOS E JOGOS (presenças) ---
 const treinosJogos = [
+    { data: "28 Nov 2026", tipo: "jogo", titulo: "Jogo vs UD Oliveirense (Liga Masters, J7)", estado: "registado",
+      presentes: ["Fábio Gonçalves", "Mendes", "Sergio Rodrigues", "Jorge Azevedo", "Américo Oliveira", "Sérgio Freitas", "Rui Rocha", "André Pinho", "António Oliveira", "Amílcar André", "José Eduardo", "Mário Oliveira", "Pedro Ferreira", "Pedro Costa", "André Gomes", "Américo Silva"],
+      extra: [] },
     { data: "25 Nov 2026", tipo: "treino", titulo: "Treino", estado: "registado",
       presentes: ["Fábio Gonçalves", "José Eduardo", "Sergio Rodrigues", "Rui Rocha", "Américo Oliveira", "Pedro Cadete", "Mário Oliveira", "Jorge Azevedo", "Américo Silva", "António Rocha", "Sérgio Freitas", "Amílcar André", "Mendes", "António Oliveira", "Pedro Ferreira", "Pedro Costa", "Joel Tavares", "Daniel Dias", "Hugo André"],
       extra: ["Marcelo", "Telmo", "António José Silva"] },
@@ -354,7 +357,7 @@ const calendario = [
     { jornada: 4,  data: "7 Nov 2026",  casa: false, adversario: "Guisande FC",              hora: "15:30", local: "Estádio Oliveira Santos",     estado: "derrota", golosNos: 1, golosEles: 3, marcadores: ["José Eduardo"] },
     { jornada: 5,  data: "14 Nov 2026", folga: true },
     { jornada: 6,  data: "21 Nov 2026", casa: true,  adversario: "Romariz FC",               hora: "15:30", local: "Campo S. Tiago de Lobão",     estado: "vitoria", golosNos: 4, golosEles: 2, marcadores: ["António Oliveira", "António Oliveira", "Auto Golo", "Sergio Rodrigues"] },
-    { jornada: 7,  data: "28 Nov 2026", casa: false, adversario: "UD Oliveirense",           hora: "15:30", local: "Oliveira de Azeméis",         estado: "agendado" },
+    { jornada: 7,  data: "28 Nov 2026", casa: false, adversario: "UD Oliveirense",           hora: "15:30", local: "Oliveira de Azeméis",         estado: "derrota", golosNos: 3, golosEles: 4, marcadores: ["José Eduardo", "Rui Rocha", "Rui Rocha"] },
     { jornada: 8,  data: "5 Dez 2026",  casa: true,  adversario: "UD Fermedo",               hora: "15:30", local: "Campo S. Tiago de Lobão",     estado: "agendado" },
     { jornada: 9,  data: "12 Dez 2026", casa: false, adversario: "CD Feirense",              hora: "15:30", local: "Sanfins",                     estado: "agendado" },
     { jornada: 10, data: "19 Dez 2026", casa: true,  adversario: "Sc S. João Ver",           hora: "15:30", local: "Campo S. Tiago de Lobão",     estado: "agendado" },
@@ -407,7 +410,9 @@ const resultadosLiga = [
     // Jornada 4
     { jornada: 4, casa: "Guisande FC", fora: "ADC Lobão", golosCasa: 3, golosFora: 1 },
     // Jornada 6
-    { jornada: 6, casa: "ADC Lobão", fora: "Romariz FC", golosCasa: 4, golosFora: 2 }
+    { jornada: 6, casa: "ADC Lobão", fora: "Romariz FC", golosCasa: 4, golosFora: 2 },
+    // Jornada 7
+    { jornada: 7, casa: "UD Oliveirense", fora: "ADC Lobão", golosCasa: 4, golosFora: 3 }
 ];
 
 // --- COMPETIÇÃO ---
@@ -521,6 +526,7 @@ const atas = [
 
 // --- HISTÓRICO ---
 const historico = [
+    { data: "28 Nov 2026", tipo: "presenca", desc: "⚽ Jogo vs UD Oliveirense (Jornada 7 da Liga Masters, fora) — derrota 3-4. Golos de José Eduardo (1) e Rui Rocha (2). 16 inscritos presentes, 0 extra." },
     { data: "30 Nov 2026", tipo: "aviso", desc: "🤝 Quotas de sócio de André Gomes e Sergio Rodrigues (50 EUR cada = 100 EUR) entregues ao clube principal — saem da gaveta dos sócios." },
     { data: "26 Nov 2026", tipo: "venda", desc: "🛍️ Venda de equipamento (26 Nov) — Jorge Azevedo comprou um Kispo (45 EUR). Total 45 EUR (entra na caixa)." },
     { data: "25 Nov 2026", tipo: "presenca", desc: "🏃 Treino registado a 25 de Novembro - 19 atletas presentes + 3 extra (Marcelo, Telmo, António José Silva)." },
@@ -624,6 +630,12 @@ const historico = [
 
 // --- NOTÍCIAS ---
 const noticias = [
+    {
+        data: "28 Nov 2026",
+        tag: "jogo",
+        titulo: "⚽ Derrota 3-4 frente ao UD Oliveirense (J7 Liga Masters)",
+        corpo: "Jogo fora. Golos de José Eduardo (1) e Rui Rocha (2). 16 jogadores presentes."
+    },
     {
         data: "30 Nov 2026",
         tag: "info",
