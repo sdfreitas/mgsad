@@ -13,7 +13,7 @@ const RECEITAS_EXTRAS = 20; // Acerto da merenda
 
 // --- CONFIGURAÇÃO DA ÉPOCA ---
 const EPOCA_ATUAL = "2026/27";
-const DATA_ULTIMA_ATUALIZACAO = "26 Nov 2026";
+const DATA_ULTIMA_ATUALIZACAO = "30 Nov 2026";
 const DIA_TREINO = "Quarta 21h";
 
 // --- PROJEÇÃO DE DESPESAS MENSAIS (gráfico do Resumo) ---
@@ -138,7 +138,8 @@ const sociosPagos = [
 const sociosPagoAoClube = [
     "André Pinho", "Jorge Azevedo", "Hugo André", "Amílcar André",
     "José Eduardo", "Joel Tavares", "Luís Paiva", "Tiago Mota", "Rui Rocha",
-    "Sérgio Freitas", "Pedro Cadete", "António Rocha", "Pedro Costa", "Mário Oliveira"
+    "Sérgio Freitas", "Pedro Cadete", "António Rocha", "Pedro Costa", "Mário Oliveira",
+    "André Gomes", "Mendes"
 ];
 
 // --- MERENDAS / FARNEL PAGOS ---
@@ -520,6 +521,7 @@ const atas = [
 
 // --- HISTÓRICO ---
 const historico = [
+    { data: "30 Nov 2026", tipo: "aviso", desc: "🤝 Quotas de sócio de André Gomes e Mendes (50 EUR cada = 100 EUR) entregues ao clube principal — saem da gaveta dos sócios." },
     { data: "26 Nov 2026", tipo: "venda", desc: "🛍️ Venda de equipamento (26 Nov) — Jorge Azevedo comprou um Kispo (45 EUR). Total 45 EUR (entra na caixa)." },
     { data: "25 Nov 2026", tipo: "presenca", desc: "🏃 Treino registado a 25 de Novembro - 19 atletas presentes + 3 extra (Marcelo, Telmo, António José Silva)." },
     { data: "21 Nov 2026", tipo: "despesa", desc: "🧾 Despesas do jogo vs Romariz FC (J6) — Merenda: Bananas 3,650 kg a 1,30 €/kg (4,75 EUR) · Bolacha Maria dourada (2,60 EUR) · Água mineral 5L (0,75 EUR) · Cuetara sortido (5,30 EUR) · Lipton 20 saquetas (2,95 EUR) · 50 copos 200ml (2,30 EUR) — Subtotal €18,65 · Massagista €25,00 — Total €43,65 (pago pela caixa)." },
@@ -622,6 +624,12 @@ const historico = [
 
 // --- NOTÍCIAS ---
 const noticias = [
+    {
+        data: "30 Nov 2026",
+        tag: "info",
+        titulo: "🤝 Cotas de sócio de André Gomes e Mendes entregues ao clube",
+        corpo: "As cotas de sócio de André Gomes e Mendes (50 EUR cada = 100 EUR) foram entregues ao clube principal. O dinheiro saiu da gaveta dos sócios."
+    },
     {
         data: "26 Nov 2026",
         tag: "info",
