@@ -13,7 +13,7 @@ const RECEITAS_EXTRAS = 20; // Acerto da merenda
 
 // --- CONFIGURAÇÃO DA ÉPOCA ---
 const EPOCA_ATUAL = "2026/27";
-const DATA_ULTIMA_ATUALIZACAO = "30 Nov 2026";
+const DATA_ULTIMA_ATUALIZACAO = "2 Dez 2026";
 const DIA_TREINO = "Quarta 21h";
 
 // --- PROJEÇÃO DE DESPESAS MENSAIS (gráfico do Resumo) ---
@@ -101,7 +101,7 @@ const pagamentos = {
     "Luís Paiva": [0, 1, 2],
     "Inácio": [0],
     "Tiago Mota": [0],
-    "Amílcar André": [0, 1, 2],
+    "Amílcar André": [0, 1, 2, 3],
     "Fábio Gonçalves": [0],
     "Zé Buraca": [0, 1],
     "André Gomes": [2],
@@ -526,6 +526,7 @@ const atas = [
 
 // --- HISTÓRICO ---
 const historico = [
+    { data: "2 Dez 2026", tipo: "pagamento", desc: "✅ Pagamentos recebidos (2 Dez) — Amílcar André pagou mais um mês de quota (20 EUR)." },
     { data: "28 Nov 2026", tipo: "presenca", desc: "⚽ Jogo vs UD Oliveirense (Jornada 7 da Liga Masters, fora) — derrota 3-4. Golos de José Eduardo (1) e Rui Rocha (2). 16 inscritos presentes, 0 extra." },
     { data: "30 Nov 2026", tipo: "aviso", desc: "🤝 Quotas de sócio de André Gomes e Sergio Rodrigues (50 EUR cada = 100 EUR) entregues ao clube principal — saem da gaveta dos sócios." },
     { data: "26 Nov 2026", tipo: "venda", desc: "🛍️ Venda de equipamento (26 Nov) — Jorge Azevedo comprou um Kispo (45 EUR). Total 45 EUR (entra na caixa)." },
@@ -630,6 +631,12 @@ const historico = [
 
 // --- NOTÍCIAS ---
 const noticias = [
+    {
+        data: "2 Dez 2026",
+        tag: "info",
+        titulo: "✅ Amílcar André pagou mais um mês de quota",
+        corpo: "Amílcar André pagou mais 20€ de quota. Já tem Set, Out, Nov e Dez liquidados."
+    },
     {
         data: "28 Nov 2026",
         tag: "jogo",
