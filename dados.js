@@ -13,7 +13,7 @@ const RECEITAS_EXTRAS = 20; // Acerto da merenda
 
 // --- CONFIGURAÇÃO DA ÉPOCA ---
 const EPOCA_ATUAL = "2026/27";
-const DATA_ULTIMA_ATUALIZACAO = "2 Dez 2026";
+const DATA_ULTIMA_ATUALIZACAO = "3 Dez 2026";
 const DIA_TREINO = "Quarta 21h";
 
 // --- PROJEÇÃO DE DESPESAS MENSAIS (gráfico do Resumo) ---
@@ -78,25 +78,25 @@ const SOCIOS_A_DEVER_10 = [
 
 // --- PAGAMENTOS DE QUOTAS (índices = posição em MESES) ---
 const pagamentos = {
-    "Pedro Costa": [0, 1, 2],
+    "Pedro Costa": [0, 1, 2, 3],
     "Telmo": [0, 1, 2],
     "Mário Oliveira": [0, 1, 2, 3],
     "Américo Silva": [0, 1, 2, 3],
     "Sergio Rodrigues": [0, 1],
     "Américo Oliveira": [0, 1, 2],
-    "Joel Tavares": [0, 1, 2],
+    "Joel Tavares": [0, 1, 2, 3],
     "Marcelo": [0, 1, 2],
     "Pedro Cadete": [0, 1, 2],
     "António Oliveira": [0],
     "André Pinho": [0, 1, 2, 3],
     "Rui Rocha": [0, 1, 2, 3, 4, 5, 6],
     "António Rocha": [0, 1, 2, 3, 4, 5, 6],
-    "Jorge Azevedo": [0, 1, 2],
+    "Jorge Azevedo": [0, 1, 2, 3, 4],
     "Pedro Ferreira": [0, 1, 2],
     "Sérgio Freitas": [0, 1],
     "José Eduardo": [0, 1, 2, 3],
     "António José Silva": [0, 1, 2, 3, 4],
-    "Hugo André": [0],
+    "Hugo André": [0, 1, 2],
     "Daniel Dias": [0],
     "Luís Paiva": [0, 1, 2],
     "Inácio": [0],
@@ -104,7 +104,7 @@ const pagamentos = {
     "Amílcar André": [0, 1, 2, 3],
     "Fábio Gonçalves": [0],
     "Zé Buraca": [0, 1],
-    "André Gomes": [2],
+    "André Gomes": [2, 3],
     "Mendes": [2]
 };
 
@@ -526,6 +526,7 @@ const atas = [
 
 // --- HISTÓRICO ---
 const historico = [
+    { data: "3 Dez 2026", tipo: "pagamento", desc: "✅ Pagamentos recebidos (3 Dez) — Jorge Azevedo pagou Dezembro e Janeiro (40 EUR) · Joel Tavares pagou Dezembro (20 EUR) · Hugo André pagou Outubro e Novembro (40 EUR) · Pedro Costa pagou Dezembro (20 EUR) · André Gomes pagou Dezembro (20 EUR)." },
     { data: "2 Dez 2026", tipo: "pagamento", desc: "✅ Pagamentos recebidos (2 Dez) — Amílcar André pagou mais um mês de quota (20 EUR)." },
     { data: "28 Nov 2026", tipo: "presenca", desc: "⚽ Jogo vs UD Oliveirense (Jornada 7 da Liga Masters, fora) — derrota 3-4. Golos de José Eduardo (1) e Rui Rocha (2). 16 inscritos presentes, 0 extra." },
     { data: "30 Nov 2026", tipo: "aviso", desc: "🤝 Quotas de sócio de André Gomes e Sergio Rodrigues (50 EUR cada = 100 EUR) entregues ao clube principal — saem da gaveta dos sócios." },
@@ -631,6 +632,12 @@ const historico = [
 
 // --- NOTÍCIAS ---
 const noticias = [
+    {
+        data: "3 Dez 2026",
+        tag: "info",
+        titulo: "✅ Pagamentos de quotas (3 Dez) — 140€",
+        corpo: "Jorge Azevedo (Dez+Jan), Joel Tavares (Dez), Hugo André (Out+Nov), Pedro Costa (Dez), André Gomes (Dez)."
+    },
     {
         data: "2 Dez 2026",
         tag: "info",
