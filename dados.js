@@ -278,6 +278,9 @@ const compras6Set = [
 
 // --- TREINOS E JOGOS (presenças) ---
 const treinosJogos = [
+    { data: "2 Dez 2026", tipo: "treino", titulo: "Treino", estado: "registado",
+      presentes: ["Fábio Gonçalves", "José Eduardo", "Sergio Rodrigues", "Rui Rocha", "Américo Oliveira", "Mário Oliveira", "Jorge Azevedo", "Américo Silva", "António Rocha", "Sérgio Freitas", "Amílcar André", "Pedro Ferreira", "Pedro Costa", "Joel Tavares", "Hugo André", "André Gomes", "André Pinho", "Tiago Mota"],
+      extra: ["Luís Paiva", "Marcelo"] },
     { data: "28 Nov 2026", tipo: "jogo", titulo: "Jogo vs UD Oliveirense (Liga Masters, J7)", estado: "registado",
       presentes: ["Fábio Gonçalves", "Mendes", "Sergio Rodrigues", "Jorge Azevedo", "Américo Oliveira", "Sérgio Freitas", "Rui Rocha", "André Pinho", "António Oliveira", "Amílcar André", "José Eduardo", "Mário Oliveira", "Pedro Ferreira", "Pedro Costa", "André Gomes", "Américo Silva"],
       extra: [] },
@@ -526,6 +529,7 @@ const atas = [
 
 // --- HISTÓRICO ---
 const historico = [
+    { data: "2 Dez 2026", tipo: "presenca", desc: "🏃 Treino registado a 2 de Dezembro - 18 atletas presentes + 2 extra (Luís Paiva, Marcelo)." },
     { data: "3 Dez 2026", tipo: "pagamento", desc: "✅ Pagamentos recebidos (3 Dez) — Jorge Azevedo pagou Dezembro e Janeiro (40 EUR) · Joel Tavares pagou Dezembro (20 EUR) · Hugo André pagou Outubro e Novembro (40 EUR) · Pedro Costa pagou Dezembro (20 EUR) · André Gomes pagou Dezembro (20 EUR)." },
     { data: "2 Dez 2026", tipo: "pagamento", desc: "✅ Pagamentos recebidos (2 Dez) — Amílcar André pagou mais um mês de quota (20 EUR)." },
     { data: "28 Nov 2026", tipo: "presenca", desc: "⚽ Jogo vs UD Oliveirense (Jornada 7 da Liga Masters, fora) — derrota 3-4. Golos de José Eduardo (1) e Rui Rocha (2). 16 inscritos presentes, 0 extra." },
@@ -632,6 +636,12 @@ const historico = [
 
 // --- NOTÍCIAS ---
 const noticias = [
+    {
+        data: "2 Dez 2026",
+        tag: "treino",
+        titulo: "🏃 Treino de 2 de Dezembro — 18 inscritos + 2 extra",
+        corpo: "18 inscritos presentes e 2 não inscritos (Luís Paiva, Marcelo). Faltaram Pedro Cadete, António Oliveira, Daniel Dias e Mendes."
+    },
     {
         data: "3 Dez 2026",
         tag: "info",
